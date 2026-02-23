@@ -9,3 +9,4 @@ Base 8
 Base 9
 Base 10
 Base 11
+Base 12
