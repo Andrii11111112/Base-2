@@ -62,3 +62,4 @@ Base 61
 Base 62
 Base 63
 Base 64
+Base 65
