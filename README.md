@@ -59,3 +59,4 @@ Base 58
 Base 59
 Base 60
 Base 61
+Base 62
