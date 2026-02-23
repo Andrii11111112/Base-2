@@ -33,3 +33,4 @@ Base 32
 Base 33
 Base 34
 Base 35
+Base 36
