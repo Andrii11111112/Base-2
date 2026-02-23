@@ -29,3 +29,4 @@ Base 28
 Base 29
 Base 30
 Base 31
+Base 32
